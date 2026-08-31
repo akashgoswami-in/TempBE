@@ -1,0 +1,11 @@
+/workspaces/TempBE/publish/AuthApi
+/workspaces/TempBE/publish/appsettings.Development.json
+/workspaces/TempBE/publish/appsettings.json
+/workspaces/TempBE/publish/AuthApi.dll
+/workspaces/TempBE/publish/AuthApi.deps.json
+/workspaces/TempBE/publish/AuthApi.runtimeconfig.json
+/workspaces/TempBE/publish/AuthApi.pdb
+/workspaces/TempBE/publish/Microsoft.OpenApi.dll
+/workspaces/TempBE/publish/Swashbuckle.AspNetCore.Swagger.dll
+/workspaces/TempBE/publish/Swashbuckle.AspNetCore.SwaggerGen.dll
+/workspaces/TempBE/publish/Swashbuckle.AspNetCore.SwaggerUI.dll
